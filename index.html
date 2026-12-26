@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Antonio Criminisi">
-<meta name="description" content="Four interactive tutorials on how modern AI works: Attention, encoders and decoders, thinking agents, and model training.">
+<meta name="description" content="Five interactive tutorials on how modern AI works: Attention, encoders and decoders, thinking agents, model training, and multimodal models that use a computer.">
 <title>Tutorials on AI | Antonio Criminisi</title>
 <script>
   (() => {
@@ -98,6 +98,7 @@ h1 { font-size: clamp(34px, 5vw, 60px); font-weight: 600; line-height: 1.08; let
 .card svg { display: block; width: 132px; height: 92px; fill: none; stroke: var(--cp-border-strong); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .card .blue { stroke: var(--blue); } .card .rose { stroke: var(--rose); } .card .amber { stroke: var(--amber); } .card .green { stroke: var(--green); }
 .card circle.blue { fill: var(--blue); } .card circle.rose { fill: var(--rose); } .card circle.amber { fill: var(--amber); } .card circle.green { fill: var(--green); }
+.cards li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 @media (max-width: 860px) { .cards { grid-template-columns: minmax(0, 1fr); } .intro { padding-block: 28px; } }
 @media (max-width: 480px) { .card { grid-template-columns: minmax(0, 1fr); padding: 20px; } .card svg { grid-row: 1; } }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
@@ -116,10 +117,10 @@ h1 { font-size: clamp(34px, 5vw, 60px); font-weight: 600; line-height: 1.08; let
   <div class="intro">
     <h1>Tutorials on AI</h1>
     <p class="byline"><strong>Antonio Criminisi</strong><span>VP Applied AI Science, Microsoft</span></p>
-    <p class="lead">There are plenty of free resources for learning about AI. I wrote this series to explain the basics in the way I find simplest and most intuitive. These first four tutorials go from a single Attention step to training a whole model, each building on the one before. I hope their interactive diagrams and animations help you understand how AI really works.</p>
+    <p class="lead">There are plenty of free resources for learning about AI. I wrote this series to explain the basics in the way I find simplest and most intuitive. These first five tutorials go from a single Attention step to models that see, hear and use a computer, each building on the one before. I hope their interactive diagrams and animations help you understand how AI really works.</p>
   </div>
   <ol class="cards">
-    <li><a class="card" href="https://chermesant.github.io/AC_Tutorials_Attention/">
+    <li><a class="card" href="https://chermesant.github.io/AC_Tutorials_1_Attention/">
       <div><h2><b>1.</b> Attention in Transformers</h2><p>How does a model know which “bank” you mean?</p></div>
       <svg viewBox="0 0 132 92" aria-hidden="true"><path class="amber" stroke-width="5" d="M18 70C26 12 98 12 112 62"/><path class="amber" d="M50 70C56 40 100 38 110 62M81 70C86 56 102 54 109 63"/><circle class="blue" cx="18" cy="74" r="7"/><circle class="blue" cx="50" cy="74" r="7"/><circle class="blue" cx="81" cy="74" r="7"/><circle class="rose" cx="113" cy="74" r="7"/></svg>
       <p class="topics">Embeddings, Attention weights, Query, Key and Value vectors, masked Attention</p>
@@ -138,6 +139,11 @@ h1 { font-size: clamp(34px, 5vw, 60px); font-weight: 600; line-height: 1.08; let
       <div><h2><b>4.</b> Model Training and Fine-Tuning</h2><p>How does a model turn a mistake into a better prediction?</p></div>
       <svg viewBox="0 0 132 92" aria-hidden="true"><path class="blue" d="M8 14C22 96 46 78 58 52C68 32 76 40 84 62C94 88 112 78 124 22"/><circle class="amber" cx="12" cy="33" r="5"/><circle class="amber" cx="20" cy="57" r="5"/><circle class="green" cx="33" cy="73" r="7"/></svg>
       <p class="topics">Supervised learning, gradient descent, backpropagation, fine-tuning, reinforcement learning</p>
+    </a></li>
+    <li><a class="card" href="https://chermesant.github.io/AC_Tutorials_5_Multimodal/">
+      <div><h2><b>5.</b> Multimodal and Computer Operating Models</h2><p>How can a model that reads tokens see a picture, hear a sound and click a button?</p></div>
+      <svg viewBox="0 0 132 92" aria-hidden="true"><rect x="8" y="10" width="116" height="72" rx="8"/><path d="M8 26H124"/><path class="blue" d="M20 37H52V69H20ZM36 37V69M20 53H52"/><path class="green" d="M64 46V60M72 39V67M80 48V58"/><path class="rose" d="M96 42V66L102 61L107 71L111 69L106 59L114 58Z"/></svg>
+      <p class="topics">Image patches, matching pictures with text, spectrograms, diffusion, clicking on a screen, safeguards</p>
     </a></li>
   </ol>
 </main>
