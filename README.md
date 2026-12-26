@@ -7,3 +7,4 @@ The home page of my interactive tutorials on AI: https://chermesant.github.io/AC
 3. [Thinking Agents](https://chermesant.github.io/AC_Tutorials_3_ThinkingModels/)
 4. [Model Training and Fine-Tuning](https://chermesant.github.io/AC_Tutorials_4_ModelTraining/)
 5. [Multimodal and Computer Operating Models](https://chermesant.github.io/AC_Tutorials_5_Multimodal/)
+6. [Classifiers and Decision Models](https://chermesant.github.io/AC_Tutorial_6_DecisionModels/)
